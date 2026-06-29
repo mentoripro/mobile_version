@@ -1,0 +1,104 @@
+@media (max-width: 500px){ 
+    .ways,
+    .img_block,
+    .download,
+    footer{
+        display: none;
+    }
+    .btn {
+        font-weight: 500;
+        color: #fff;
+        border-radius: 4px;
+        padding: 13px 20px;
+        background: #f23935;
+        transition: 0.4s;
+        font-size: 19px;
+    }
+    .main{
+        height: auto;
+    }
+    .main .container {
+        width: 95%;
+    }
+    .main .container header {
+        margin-bottom: 120px;
+    }
+    .main .container header menu {
+        display: none;
+    }
+    .main .container header aside{
+        display: none;
+    }
+    .sp{
+        width: 40px;
+        height: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .sp nav{
+        width: 100%; 
+        height: 3px;
+        background: #fff;
+        border-radius: 25px;
+        
+    }
+    .main .container .content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main .container .content article {
+        width: 100%;
+    }
+    .main .container .content article h1 {
+        font-family: var(--second-family);
+        font-weight: 500;
+        font-size: 60px;
+        text-align: center;
+        color: #efefef;
+        margin-bottom: 25px;
+    }   
+    .main .container .content article p {
+        width: 100%;
+        font-size: 19px;
+        color: #acacac;
+    }
+    .main .container .content > img {
+        width: 50%;
+        margin-top: 50px;
+    }
+
+    .about{
+        padding-top: 50px;
+    }
+    .about .container{
+        width: 95%;
+        flex-direction: column;
+    }
+    .about .container > img{
+        width: 80%;
+        order: 1;
+    }
+    .about .container article {
+        width: 90%;
+        margin-bottom: 55px;
+    }
+
+    .services .container{
+        width: 95%;
+    }
+
+    .services .container article {
+        width: 100%;
+    }
+
+    .services .container article h1{
+        font-family: var(--second-family);
+        font-weight: 700;
+        font-size: 28px;
+        text-align: center;
+        color: #1e1e1e;
+    }
+    
+}
